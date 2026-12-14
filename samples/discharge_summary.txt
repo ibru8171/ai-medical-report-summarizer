@@ -1,0 +1,40 @@
+CITY GENERAL HOSPITAL - DISCHARGE SUMMARY (FICTIONAL SAMPLE)
+Patient Name: John Sample
+MRN: 00482917
+DOB: 12/03/1961
+Phone: 555-201-3344
+
+History:
+58-year-old male admitted with chest discomfort and shortness of breath on exertion for 3 days. History of type 2 diabetes and hypertension.
+
+Vitals: BP 152/94, HR 98, Temp 37.2 C, SpO2 95%, RR 18
+
+Laboratory:
+Hemoglobin 13.1 g/dL
+WBC 12.8 x10^9/L
+Glucose 214 mg/dL
+HbA1c 8.9 %
+Creatinine 1.6 mg/dL
+Potassium 4.2 mmol/L
+LDL 162 mg/dL
+Troponin negative x2
+
+Findings:
+ECG showed no acute ischemic changes. Chest X-ray revealed mild left lower lobe consolidation consistent with community-acquired pneumonia. Patient was treated with IV antibiotics and improved over 4 days.
+
+Discharge Diagnoses:
+- Community-acquired pneumonia, left lower lobe
+- Type 2 diabetes mellitus, poorly controlled
+- Hypertension
+- Stage 3a chronic kidney disease (suspected)
+
+Discharge Medications:
+- Amoxicillin 875 mg twice daily for 5 days
+- Metformin 1000 mg twice daily
+- Amlodipine 5 mg once daily
+- Atorvastatin 40 mg at night
+
+Follow-up:
+- See primary care physician in 1 week
+- Repeat creatinine and HbA1c in 4 weeks
+- Return to emergency department if fever, worsening breathlessness or chest pain occurs

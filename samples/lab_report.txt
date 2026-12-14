@@ -1,0 +1,20 @@
+SUNRISE DIAGNOSTICS - LAB REPORT (FICTIONAL SAMPLE)
+Patient Name: Priya Example
+Patient ID: LAB-77120
+
+Complete Blood Count:
+Hemoglobin: 10.2 g/dL
+WBC: 6.4 x10^9/L
+Platelets: 310 x10^9/L
+
+Metabolic and Thyroid Panel:
+Fasting Glucose: 92 mg/dL
+TSH: 7.8 mIU/L
+Sodium: 139 mmol/L
+ALT: 31 U/L
+
+Impression:
+Mild anemia. Elevated TSH suggestive of subclinical hypothyroidism.
+
+Plan:
+Iron studies recommended. Repeat thyroid function tests with free T4 in 6 weeks.
